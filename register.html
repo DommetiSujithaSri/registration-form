@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Course Registration Successful</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background-color: #b4d68a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .success-container {
+      background: #fef9e8;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(80,150,250,1);
+      text-align: center;
+      max-width: 300px;
+      width: 100%;
+    }
+
+    .success-icon {
+      font-size: 55px;
+      color: #3498db;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: blue;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: black;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+    .course-name {
+      font-weight: bold;
+      color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <div class="success-container">
+    <div class="success-icon">🎓</div>
+    <h2>Course Registration Successful!</h2>
+    <p>You have successfully registered for<br>
+      <span class="course-name" id="displayCourse">[Course Name Here]</span>.
+    </p>
+
+  <script>
+    document.getElementById("displayCourse").innerText = localStorage.getItem("selectedCourse") || "your selected course";
+  </script>
+</body>
+</html>
